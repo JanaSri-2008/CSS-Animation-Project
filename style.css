@@ -1,0 +1,64 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: #eaf3ff;
+    padding: 40px;
+}
+
+h1 {
+    color: #234a80;
+}
+
+input {
+    padding: 12px;
+    border: 1px solid gray;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+.box {
+    width: 200px;
+    padding: 30px;
+    margin: 50px auto;
+    background: orange;
+    color: white;
+    font-size: 22px;
+    border-radius: 15px;
+}
+
+/* CSS Animation */
+.animate {
+    animation-name: moveBox;
+    animation-duration: 1.5s;
+    animation-timing-function: ease-in-out;
+    animation-delay: 0s;
+    animation-iteration-count: 1;
+}
+
+/* Animation properties */
+@keyframes moveBox {
+    0% {
+        transform: translateX(-150px);
+        opacity: 0;
+    }
+
+    50% {
+        transform: translateX(100px);
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
